@@ -1,8 +1,15 @@
 # RF Impedance Matching: LTspice + Python
 
 Matching a 20 + j15 Ω load to a 50 Ω source at 100 MHz using an L-network.
-## Matched circuit
-![Schematic](schematic.png)
+
+## Circuits
+### Matched circuit (with L-network)
+![Matched schematic](MATCHED%20LTSPICE%20SCHEMATIC.png)
+
+### Unmatched circuit (baseline)
+![Unmatched schematic](unmatched%20ltspice%20schematic.png)
+
+## Python results
 ![Return loss and VSWR](Figure_1.png)
 
 ## LTspice results
