@@ -2,11 +2,11 @@
 
 Matching a 20 + j15 Ω load to a 50 Ω source at 100 MHz using an L-network.
 
-![Return loss and VSWR](rf_matching_plot.png)
+![Return loss and VSWR](Figure_1.png)
 
 ## LTspice results
-![Matched](ltspice_matched.png)
-![Unmatched](ltspice_unmatched.png)
+![Matched](ltspice_matched.Png.png)
+![Unmatched](ltspice_unmatched.png.png)
 
 ## Summary
 - **Problem:** An unmatched 20 + j15 Ω load in a 50 Ω system reflects a large part of the signal (return loss 6.6 dB, VSWR 2.76).
